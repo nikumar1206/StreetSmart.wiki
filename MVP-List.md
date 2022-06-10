@@ -13,7 +13,7 @@ StreetSmart, a StreetEasy clone, is an application that allows users to rent, bu
 * Users may also be able to create, update, and delete any listings they post themselves.
 
 ## Maps
-* Implement the Google Maps API so users may have a better understanding of a listing's location (access to nearest public transportation, food spots ...)
+* Implement the Google Maps API so users may have a better understanding of a listing's location (access to nearest public transportation, food spots, etc)
 
 ## Search
 * Listings should be searchable and filterable (using location, amenities, etc)
