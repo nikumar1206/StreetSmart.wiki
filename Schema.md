@@ -12,4 +12,5 @@
 | updated_at      	| datetime 	| not null                  	|
 
 has_many listings
+
 has_many saved_listings
