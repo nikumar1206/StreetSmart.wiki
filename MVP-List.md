@@ -4,7 +4,7 @@ StreetSmart, a StreetEasy clone, is an application that allows users to rent, bu
 * This site will be live!
 
 ## New account creation and login
-* Allow users to sign up, sign in, and logout.
+* Allow users to sign up, sign in, and sign out.
 * Implement a demo login for users to engage with the website.
 
 
