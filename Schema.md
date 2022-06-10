@@ -10,3 +10,6 @@
 | session_token   	| string   	| not null, indexed         	|
 | created_at      	| datetime 	| not null                  	|
 | updated_at      	| datetime 	| not null                  	|
+
+has_many listings
+has_many saved_listings
