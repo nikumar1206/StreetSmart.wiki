@@ -1,5 +1,3 @@
-# Postgres Database Schema
-
 ## [Users](https://github.com/nikumar1206/StreetSmart/wiki/schema#users)
 
 | column name     	| datatype 	| details                   	|
