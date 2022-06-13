@@ -2,7 +2,7 @@
 
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
-| id              	| integer  	| not null, primary key     	|
+| `id`              	| integer  	| not null, primary key     	|
 | name            	| string   	| not null                  	|
 | email           	| string   	| not null, indexed, unique 	|
 | phone           	| string   	|                           	|
