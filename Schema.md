@@ -17,7 +17,7 @@ has_many listings
 
 has_many saved_listings
 
-## Listings
+## [Listings](https://github.com/nikumar1206/StreetSmart/wiki/schema#listings)
 | column name  	| datatype 	| details                   	|
 |--------------	|----------	|---------------------------	|
 | id           	| integer  	| not null, primary key     	|
@@ -35,7 +35,7 @@ has_many saved_listings
 | created_at   	| datetime 	| not null                  	|
 | updated_at   	| datetime 	| not null                  	|
 
-## Saved Listings
+## [Saved Listings](https://github.com/nikumar1206/StreetSmart/wiki/schema#saved_listings)
 | column name 	| datatype 	| details               	|
 |-------------	|----------	|-----------------------	|
 | id          	| integer  	| not null, primary key 	|
