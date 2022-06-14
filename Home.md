@@ -3,12 +3,12 @@ Welcome to the Street-Smart Wiki, a StreetEasy clone.
 # StreetEasyClone Design Documents
 
 
-[MVP List](https://github.com/nikumar1206/Street-Smart/wiki/MVP-List)
+[MVP List](https://github.com/nikumar1206/StreetSmart/wiki/MVP-List)
 
-[Database Schema](https://github.com/nikumar1206/Street-Smart/wiki/Schema)
+[Database Schema](https://github.com/nikumar1206/StreetSmart/wiki/Schema)
 
-[Sample State](https://github.com/nikumar1206/Street-Smart/wiki/Sample-State)
+[Sample State](https://github.com/nikumar1206/StreetSmart/wiki/Sample-State)
 
-[Frontend Routes and Components](https://github.com/nikumar1206/Street-Smart/wiki/Frontend-routes-and-components)
+[Frontend Routes and Components](https://github.com/nikumar1206/StreetSmart/wiki/Frontend-routes-and-components)
 
-[Backend Routes](https://github.com/nikumar1206/Street-Smart/wiki/Backend-Routes)
+[Backend Routes](https://github.com/nikumar1206/StreetSmart/wiki/Backend-Routes)
