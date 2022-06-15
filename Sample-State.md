@@ -27,6 +27,7 @@
         agentId: 44
       },
     },
+
     scheduledShowings: {
         10: {
            id: 10,
@@ -50,13 +51,17 @@
         }
     }
   },
+
   ui: {
     loading: true/false,
     modal: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     reservationForm: ["Payment cannot be blank"],
   },
+
   session: { currentUser: 5 }
+
 }
