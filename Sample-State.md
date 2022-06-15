@@ -12,7 +12,6 @@
         username: "jane tarzan",
       }
     },
-
     listings: {
       1: {
         id: 1,
@@ -28,7 +27,6 @@
         agentId: 44
       },
     },
-
     scheduledShowings: {
         10: {
            id: 10,
@@ -43,7 +41,6 @@
            agentId: 3,
         }
     },
-
     saves: {
         1: {
            id: 1, 
@@ -51,7 +48,7 @@
            listingId: 1
         }
     },
-
+  }
   ui: {
     loading: true/false,
     modal: true/false
