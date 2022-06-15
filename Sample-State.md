@@ -1,11 +1,10 @@
 ```
-{.  
-    entities: {
-    users: {
-      11: {
-        id: 11,
-        username: "john smith",
-        email: "johnsmith@gmail.com"
+{  entities: {
+     users: {
+> >        11: {
+> >         id: 11,
+> >         username: "john smith",
+> >         email: "johnsmith@gmail.com"
       },
       25: {
         id: 25,
