@@ -46,7 +46,7 @@
            id: 1, 
            userId: 2,
            listingId: 1
-        }
+        },
     },
   }
   ui: {
