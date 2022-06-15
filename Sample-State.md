@@ -65,6 +65,5 @@
   session: { 
     currentUser: 5 
   },
-
 }
 ```
