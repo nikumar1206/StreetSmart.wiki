@@ -49,8 +49,7 @@
            userId: 2,
            listingId: 1
         }
-    }
-  },
+    },
 
   ui: {
     loading: true/false,
