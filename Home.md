@@ -5,7 +5,7 @@ Welcome to the Street-Smart Wiki, a StreetEasy clone.
 
 [MVP List](https://github.com/nikumar1206/StreetSmart/wiki/MVP-List)
 
-[Database Schema](https://github.com/nikumar1206/StreetSmart/wiki/Schema)
+[Database Schema](https://github.com/nikumar1206/StreetSmart/wiki/Database-Schema)
 
 [Sample State](https://github.com/nikumar1206/StreetSmart/wiki/Sample-State)
 
