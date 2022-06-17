@@ -1,3 +1,11 @@
+```
+Root
+└─── App
+      └─── Navigation
+      └─── Main
+      └─── Foot
+```
+
 * /
     * Splash
 * /login
