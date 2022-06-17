@@ -2,31 +2,24 @@ HTML
 * `GET /` - `StaticPagesController#root`
 
 API Endpoints
+
 users
-* `GET /api/users` returns the user information of displayed posts
-* `POST /api/users` is for sign up
+* `GET /api/users/:id` -returns basic user information
+* `PATCH /api/users/:id` - edit form for user information
+* `POST /api/users` - create user
 
 session
-* `POST /api/session` is for log in
-* `DELETE /api/session` is for log out
+* `POST /api/session` - login user
+* `DELETE /api/session` - logout user
 
-posts
-* `GET /api/posts` returns all posts filtered by follows
-* `GET /api/posts/:id` returns a post
-* `POST /api/posts` creates a post
-* `PATCH /api/posts/:id` edits a post
-* `DELETE /api/posts/:id` removes a post
+properties
+* `GET /api/properties/:id` - returns all properties filtered for specific elements
+* `GET /api/property/:id` - returns the show page for a property
+* `POST /api/posts` - create a property
+* `PATCH /api/posts/:id` - edit a property
+* `DELETE /api/posts/:id` - remove a post
 
-comments
-* `POST /api/comments` creates a comment
-* `PATCH /api/comments/:id` edits a comment
-* `DELETE /api/comments/:id` removes a comment
-
-kudos
-* `POST /api/kudos` gives kudos to a post
-* `DELETE /api/kudos/:id` removes kudos from a post
-
-follows
-* `GET /api/follows` returns all users who follow the current user
-* `POST /api/follows` follows a user
-* `DELETE /api/follows/:id` removes a follow
+saves
+* `GET /api/users/:id/saves` - return all saved properties of a user.
+* `POST /api/users/:id/save` - save a property. 
+* `DELETE /api/follows/:id` - delete a saved property of a user.
