@@ -1,4 +1,5 @@
 Welcome to the Street-Smart Wiki, a StreetEasy clone.
+
 [Link to App](http://www.google.com)
 
 # StreetEasyClone Design Documents
