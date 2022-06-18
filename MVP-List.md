@@ -4,20 +4,22 @@ StreetSmart, a StreetEasy clone, is an application that allows users to rent, bu
 * This site will be go live on Heroku!
 
 ## 2. New account creation and login
-* Allow users to sign up, sign in, and sign out.
+* Allow users to sign up, sign in, and sign out fully secured.
 * Implement a demo login for users to engage with the website.
 
+## 3. Properties Show Page 
+* Each property listing will have its own show page, listing basic details about the property such as # of bed/baths, location, etc.
+* Each show page for a listing will include a gallery of images further detailing the property.  
 
-## Listings
-* All users may browse listings, but cannot favorite, save, or request tours without logging in.
+## 4.  Update/Delete Properties
 * Users may also be able to create, update, and delete any listings they post themselves.
+* Users may also save or request tours with any of the listed properties.
 
-## Maps
+## 5. Maps
 * Implement the Google Maps API so users may have a better understanding of a listing's location (access to nearest public transportation, food spots, etc)
 
-## Search
-* Listings should be searchable and filterable (using location, amenities, etc).
+## 6. Search
+* Users should be able to search for listings, and use filters such as location, price, amenities, etc.
 * Users should be able to search for other users (real estate agents).
 
-## Production README
-* Write up a Production README for fellow programmers.
+## 7. Production README
