@@ -10,6 +10,6 @@ Welcome to the Street-Smart Wiki, a StreetEasy clone.
 
 * [Sample State](https://github.com/nikumar1206/StreetSmart/wiki/Sample-State)
 
-* [Frontend Routes and Components](https://github.com/nikumar1206/StreetSmart/wiki/Frontend-routes-and-components)
+* [Frontend Routes and Components](https://github.com/nikumar1206/StreetSmart/wiki/Frontend-Routes-and-Components)
 
 * [Backend Routes](https://github.com/nikumar1206/StreetSmart/wiki/Backend-Routes)
