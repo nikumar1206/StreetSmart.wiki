@@ -2,7 +2,7 @@ Welcome to the StreetSmart Wiki, a StreetEasy clone.
 
 [Link to App](http://www.google.com)
 
-StreetSmart Design Documents are linked below!
+Design Documents are linked below!
 
 * [MVP List](https://github.com/nikumar1206/StreetSmart/wiki/MVP-List)
 
