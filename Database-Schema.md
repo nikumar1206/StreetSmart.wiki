@@ -59,10 +59,11 @@
 |-------------	|----------	|-----------------------	|
 | id          	| integer  	| not null, primary key 	|
 | listing_id  	| string   	| not null, indexed     	|
-| user_id     	| string   	| not null, indexed     	|
+| realtor_id    | string   	| not null, indexed     	|
 | created_at  	| datetime 	| not null              	|
 | updated_at  	| datetime 	| not null              	|
 
 * indexed on `listing id` and `user_id`
+* `realtor_id` references `user`
 * foreign key: `belongs_to listing`
 * foreign key: `belongs_to user`
