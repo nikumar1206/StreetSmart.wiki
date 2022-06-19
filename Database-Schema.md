@@ -21,7 +21,7 @@
 | column name  	| datatype 	| details                   	|
 |--------------	|----------	|---------------------------	|
 | `id`           	| integer  	| not null, primary key     	|
-| `name`         	| string   	| not null                  	|
+| `name`         	| string   	| not null, indexed, unique     |
 | `location`     	| string   	| not null, indexed, unique 	|
 | `neighborhood` 	| string   	| not null, indexed         	|
 | `zip`          	| integer  	| not null, indexed         	|
