@@ -8,7 +8,7 @@ StreetSmart, a StreetEasy clone, is an application that allows users to rent, bu
 * Implement a demo login for users to engage with the website.
 
 ## 3. Properties Show Page - 2 Days
-* Each property listing will have its own show page, listing basic details about the property such as # of bed/baths, location, etc.
+* Each property listing will have its own show page, listing basic details about the property such as number of bed/baths, location, etc.
 * Each show page for a listing will include a gallery of images further detailing the property.  
 
 ## 4.  Properties CRUD - 2 Days
