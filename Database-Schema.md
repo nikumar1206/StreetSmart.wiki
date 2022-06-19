@@ -52,5 +52,18 @@ index on `name`, `email`, and `session_token`
 | `updated_at`  	| datetime 	| not null              	|
 
 * indexed on `listing id` and `user_id`
-* foreign keys: `
-* belongs to `listing` and `user`
+* foreign key: `belongs_to listing`
+* foreign key: `belongs_to user`
+
+## [`appointments`](https://github.com/nikumar1206/StreetSmart/wiki/schema#appointments)
+| column name 	| datatype 	| details               	|
+|-------------	|----------	|-----------------------	|
+| id          	| integer  	| not null, primary key 	|
+| listing_id  	| string   	| not null, indexed     	|
+| user_id     	| string   	| not null, indexed     	|
+| created_at  	| datetime 	| not null              	|
+| updated_at  	| datetime 	| not null              	|
+
+* indexed on `listing id` and `user_id`
+* foreign key: `belongs_to listing`
+* foreign key: `belongs_to user`
