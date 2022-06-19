@@ -37,7 +37,7 @@ index on `name`, `email`, and `session_token`
 | `updated_at`   	| datetime 	| not null                  	|
 
 * indexed on `location, neighborhood, zip, type, beds, bath`
-* `realtor_id references user`
+* `realtor_id` references `user`
 * `has_many appointments`
 * `belongs_to realtor`
 
