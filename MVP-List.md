@@ -11,7 +11,7 @@ StreetSmart, a StreetEasy clone, is an application that allows users to rent, bu
 * Each property listing will have its own show page, listing basic details about the property such as # of bed/baths, location, etc.
 * Each show page for a listing will include a gallery of images further detailing the property.  
 
-## 4.  Update/Delete Properties - 2 Days
+## 4.  Properties CRUD - 2 Days
 * Users may also be able to create, update, and delete any listings they post themselves.
 * Users may also save or request tours with any of the listed properties.
 
