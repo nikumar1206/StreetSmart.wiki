@@ -1,31 +1,34 @@
 ```
+### Not Logged In: 
+* /
+    * Home
+* /login
+    * SessionForm
+* /signup
+    * SessionForm
+* /listings
+    * ListingsIndex
+
+### Logged In: 
+* /users/:userId
+    * Profile
+        * SavedListingsIndex
+            * SavedListingsItemIndex
+* /listings
+    * ListingsIndex
+* /listings/new
+    * NewPropertiesForm
+* /listings/:propertyId
+    * ShowProperty
+* /listings/:propertyId/edit
+    * EditProperty
+
+```
+
+```
 Root
 └─── App
       └─── Navigation
       └─── Main
       └─── Foot
-```
-
-
-```
-* /
-    * Splash
-* /login
-    * SessionForm
-* /signup
-    * SessionForm
-* /users/:userId
-    * User Dashboard
-        * /edit
-        * /saves
-
-* /properties
-    * Properties Index
-* /properties/new
-    * Properties Form
-* /properties/:propertyId
-    * Properties Show
-          * /edit
-          * Properties Edit
-    * Save Property 
 ```
