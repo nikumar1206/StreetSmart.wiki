@@ -55,8 +55,8 @@
   },
 
   errors: {
-    login: ["Incorrect username/password combination"],
-    reservationForm: ["Payment cannot be blank"],
+    userErrors: ["Password must be at least 6 characters long"],
+    sessionErrors: ["Username/Password cannot be blank"]
   },
 
   session: { 
