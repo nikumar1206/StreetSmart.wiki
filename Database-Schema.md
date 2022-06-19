@@ -1,4 +1,4 @@
-## [`Users`](https://github.com/nikumar1206/StreetSmart/wiki/schema#users)
+## [`users`](https://github.com/nikumar1206/StreetSmart/wiki/schema#users)
 
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
@@ -18,7 +18,7 @@ index on `name`, `email`, and `session_token`
 * foreign key: `has_many appointments`
 * foreign key: `has_many notes`
 
-## [`Listings`](https://github.com/nikumar1206/StreetSmart/wiki/schema#listings)
+## [`listings`](https://github.com/nikumar1206/StreetSmart/wiki/schema#listings)
 | column name  	| datatype 	| details                   	|
 |--------------	|----------	|---------------------------	|
 | `id`           	| integer  	| not null, primary key     	|
@@ -42,7 +42,7 @@ index on `name`, `email`, and `session_token`
 * `belongs_to realtor`
 
 
-## [`Saved Listings`](https://github.com/nikumar1206/StreetSmart/wiki/schema#saved_listings)
+## [`saved_listings`](https://github.com/nikumar1206/StreetSmart/wiki/schema#saved_listings)
 | column name 	| datatype 	| details               	|
 |-------------	|----------	|-----------------------	|
 | `id`          	| integer  	| not null, primary key 	|
@@ -52,4 +52,5 @@ index on `name`, `email`, and `session_token`
 | `updated_at`  	| datetime 	| not null              	|
 
 * indexed on `listing id` and `user_id`
+* foreign keys: `
 * belongs to `listing` and `user`
