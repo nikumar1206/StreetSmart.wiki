@@ -11,9 +11,12 @@
 | `created_at`      	| datetime 	| not null                  	|
 | `updated_at`      	| datetime 	| not null                  	|
 
-has_many listings
+index on `name`, `email`, and `session_token`
 
-has_many saved_listings
+* foreign key: `has_many listings`
+* foreign key: `has_many saved_listings`
+* foreign key: `has_many appointments`
+* foreign key: `has_many notes`
 
 ## [`Listings`](https://github.com/nikumar1206/StreetSmart/wiki/schema#listings)
 | column name  	| datatype 	| details                   	|
@@ -26,12 +29,18 @@ has_many saved_listings
 | `rent?`        	| boolean  	| default false             	|
 | `own?`         	| boolean  	| default false             	|
 | `type`         	| string   	| indexed                   	|
-| `owner_id`     	| integer  	| not null, indexed         	|
+| `realtor_id`     	| integer  	| not null, indexed         	|
 | `price`        	| integer  	| not null                  	|
 | `beds`         	| integer  	| indexed                   	|
 | `bath`         	| integer  	| indexed                   	|
 | `created_at`   	| datetime 	| not null                  	|
 | `updated_at`   	| datetime 	| not null                  	|
+
+* indexed on `location, neighborhood, zip, type, beds, bath`
+* `realtor_id references user`
+* `has_many appointments`
+* `belongs_to realtor`
+
 
 ## [`Saved Listings`](https://github.com/nikumar1206/StreetSmart/wiki/schema#saved_listings)
 | column name 	| datatype 	| details               	|
