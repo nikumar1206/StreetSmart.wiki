@@ -1,4 +1,4 @@
-StreetSmart, a StreetEasy clone, is an application that allows users to rent, buy, and sell properties in New York City.
+StreetSmart, a StreetEasy clone, is an application that allows users to rent, buy, and sell properties in New York City. The clone will have the following MVPs.
 
 ## 1. Hosting on Heroku - 1 Day
 * This site will be go live on Heroku!
