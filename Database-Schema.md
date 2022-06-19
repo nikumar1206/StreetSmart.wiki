@@ -11,8 +11,7 @@
 | `created_at`      	| datetime 	| not null                  	|
 | `updated_at`      	| datetime 	| not null                  	|
 
-index on `name`, `email`, and `session_token`
-
+* indexed on `name`, `email`, and `session_token`
 * foreign key: `has_many listings`
 * foreign key: `has_many saved_listings`
 * foreign key: `has_many appointments`
